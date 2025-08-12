@@ -1,0 +1,23 @@
+[
+  {
+    "id": "gm-bds",
+    "teamA": "GM",
+    "teamB": "BDS",
+    "date": "2025-09-13 20:00",
+    "stage": "Worlds — Playoffs"
+  },
+  {
+    "id": "kc-fal",
+    "teamA": "KC",
+    "teamB": "FAL",
+    "date": "2025-09-12 18:30",
+    "stage": "Worlds — Swiss"
+  },
+  {
+    "id": "fur-dig",
+    "teamA": "FUR",
+    "teamB": "DIG",
+    "date": "2025-09-11 21:00",
+    "stage": "Worlds — Swiss"
+  }
+]

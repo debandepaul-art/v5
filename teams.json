@@ -1,0 +1,92 @@
+[
+  {
+    "id": "GM",
+    "name": "Gentle Mates",
+    "logo": "assets/logos/GM.svg",
+    "colors": [
+      "#ff2e88",
+      "#ffffff"
+    ],
+    "bio": "Club français fondé en 2023, porté par une fanbase monstrueuse et une identité créative. Sur Rocket League, GM mêle jeu rapide, confiance et storytelling qui embarque tout le monde."
+  },
+  {
+    "id": "VIT",
+    "name": "Vitality",
+    "logo": "assets/logos/VIT.svg",
+    "colors": [
+      "#ffd100",
+      "#111111"
+    ],
+    "bio": "Institution de l’e‑sport européen. Vitality impose sa rigueur et une maîtrise clinique des timings. Un style propre, agressif, calibré pour les grands rendez‑vous."
+  },
+  {
+    "id": "KC",
+    "name": "Karmine Corp",
+    "logo": "assets/logos/KC.svg",
+    "colors": [
+      "#00BFFF",
+      "#0a0f1a"
+    ],
+    "bio": "La Blue Wall. Ambition XXL, intensité et mental. Karmine Corp joue avec le cœur et un rythme qui étouffe les adversaires quand la machine se lance."
+  },
+  {
+    "id": "BDS",
+    "name": "Team BDS",
+    "logo": "assets/logos/BDS.svg",
+    "colors": [
+      "#ff4db8",
+      "#1e1e1e"
+    ],
+    "bio": "Méthodiques, glacials. BDS excelle sur la rotation parfaite et le réalisme devant les cages. Peu d’erreurs, maximum d’impact."
+  },
+  {
+    "id": "FUR",
+    "name": "FURIA",
+    "logo": "assets/logos/FUR.svg",
+    "colors": [
+      "#ffffff",
+      "#000000"
+    ],
+    "bio": "FURIA, c’est le Brésil qui vibre. Créativité, mécaniques flamboyantes, et un sens du clutch qui retourne des séries entières."
+  },
+  {
+    "id": "DIG",
+    "name": "Dignitas",
+    "logo": "assets/logos/DIG.svg",
+    "colors": [
+      "#f5d000",
+      "#121212"
+    ],
+    "bio": "Organisation historique. Dignitas a la science des BO longs : adaptation constante, lecture de jeu, finitions propres."
+  },
+  {
+    "id": "FUT",
+    "name": "FUT Esports",
+    "logo": "assets/logos/FUT.svg",
+    "colors": [
+      "#ff6d00",
+      "#0a0f1a"
+    ],
+    "bio": "L’énergie turque. FUT joue sur le tempo, l’audace en solo plays et une défense qui refuse de plier."
+  },
+  {
+    "id": "FAL",
+    "name": "Team Falcons",
+    "logo": "assets/logos/FAL.svg",
+    "colors": [
+      "#00d084",
+      "#0a0f1a"
+    ],
+    "bio": "Team Falcons incarne la régularité MEA : solide, disciplinée, et explosive quand il le faut. Une équipe qui n’abandonne jamais."
+  },
+  {
+    "id": "NRG",
+    "name": "NRG",
+    "logo": "assets/logos/NRG.svg",
+    "colors": [
+      "#e11d48",
+      "#0a0f1a"
+    ],
+    "bio": "Mythique sur la scène NA. NRG alterne phases patientes et accélérations soudaines, portée par des moments iconiques."
+  }
+]
