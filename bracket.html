@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket League Hub — Bracket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container" style="display:flex;align-items:center;gap:12px">
+    <div class="brand"><div class="badge">RLH</div> Rocket League Hub</div>
+    <nav class="nav">
+      <a href="index.html" id="nav-home">Accueil</a>
+      <a href="teams.html" id="nav-teams">Équipes</a>
+      <a href="bracket.html" id="nav-bracket">Bracket</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section card pad appear">
+    <div style="display:flex;align-items:center;gap:12px">
+      <h2 class="sec-title" style="margin-right:auto">Bracket 8 équipes</h2>
+      <button class="pill" onclick="randomizeSeeds()">Tirer au sort</button>
+    </div>
+    <p class="muted">Sélectionne 8 équipes. Clique sur une case pour faire avancer l'équipe jusqu'au titre 🏆</p>
+    <div id="team-selectors" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin:10px 0"></div>
+  </section>
+
+  <section class="section card pad appear">
+    <div id="bracket" class="grid"></div>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <a id="bn-home" href="index.html">Home</a>
+  <a id="bn-teams" href="teams.html">Équipes</a>
+  <a id="bn-bracket" href="bracket.html">Bracket</a>
+</nav>
+
+<footer class="footer">© 2025 Rocket League Hub — démo statique.</footer>
+<script src="app.js"></script>
+<script>markActive('bracket'); initBracketPage();</script>
+</body>
+</html>

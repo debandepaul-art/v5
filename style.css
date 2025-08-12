@@ -1,0 +1,48 @@
+
+*{box-sizing:border-box}
+:root{
+  --bg:#0b0f1a; --text:#e6edf7; --muted:#a4b0cf; --panel:#0f1628; --panel2:#0e1424;
+  --border:#1f2a45; --pink:#ff3ea5; --blue:#4cc9f0; --grad:linear-gradient(135deg,var(--pink),var(--blue));
+}
+html,body{margin:0;height:100%;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg) url('assets/ui/bg.svg') center/cover no-repeat fixed;color:var(--text)}
+.container{max-width:1050px;margin:0 auto;padding:16px}
+.header{position:sticky;top:0;z-index:50;background:rgba(8,12,22,.75);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900}
+.brand .badge{width:36px;height:36px;border-radius:10px;background:var(--grad);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.nav{display:flex;gap:10px;margin-left:auto}
+.nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:12px;border:1px solid transparent}
+.nav a.active,.nav a:hover{border-color:var(--border);background:var(--panel)}
+
+.hero{background:var(--grad);border-radius:22px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.45);animation:rise .5s ease both}
+.hero h1{margin:0 0 6px 0;font-size:2rem}
+.hero p{margin:0 0 10px 0;color:#f0f6ff}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{padding:6px 10px;border-radius:9999px;border:1px solid #ffffff33;background:#ffffff22;color:#fff;font-size:.85rem}
+
+.section{margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.card.pad{padding:16px}
+.sec-title{font-weight:900;font-size:1.2rem;margin:0 0 10px}
+.muted{color:var(--muted)}
+
+.carousel{display:grid;grid-auto-flow:column;gap:14px;overflow:auto;padding:6px 2px 8px;scroll-snap-type:x mandatory}
+.poster{min-width:320px;height:160px;border-radius:16px;position:relative;overflow:hidden;scroll-snap-align:start;border:1px solid var(--border);background:var(--panel2)}
+.poster .halo{position:absolute;inset:0;background:radial-gradient(1200px 400px at -10% 110%, #ff3ea544, transparent), radial-gradient(1200px 400px at 110% -10%, #4cc9f044, transparent);mix-blend:screen}
+.poster .row{position:absolute;inset:auto 0 0 0;padding:12px;display:flex;align-items:center;gap:8px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.6))}
+.logo{width:40px;height:40px;border-radius:10px;border:1px solid var(--border);background:#070b14;display:grid;place-items:center;overflow:hidden}
+.badge{padding:4px 8px;border-radius:999px;border:1px solid var(--border);color:var(--muted);font-size:.8rem}
+
+.grid{display:grid;gap:12px}
+.team-card{display:flex;gap:12px;align-items:center;padding:12px}
+.team-card .info{flex:1}
+.team-card .name{font-weight:800}
+.team-card .bio{color:var(--muted);font-size:.95rem;margin-top:4px}
+
+.bottom-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:40;background:rgba(10,14,24,.85);backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:18px;display:flex;gap:18px;padding:10px 16px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.bottom-nav a{color:var(--text);text-decoration:none;font-weight:600;opacity:.8}
+.bottom-nav a.active,.bottom-nav a:hover{opacity:1}
+
+.footer{color:var(--muted);text-align:center;padding:40px 0}
+
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.appear{animation:rise .4s ease both}

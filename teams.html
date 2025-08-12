@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket League Hub — Équipes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container" style="display:flex;align-items:center;gap:12px">
+    <div class="brand"><div class="badge">RLH</div> Rocket League Hub</div>
+    <nav class="nav">
+      <a href="index.html" id="nav-home">Accueil</a>
+      <a href="teams.html" id="nav-teams">Équipes</a>
+      <a href="bracket.html" id="nav-bracket">Bracket</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section card pad appear">
+    <h2 class="sec-title">Équipes</h2>
+    <p class="muted">Bios dynamiques et logos stylisés. Modifie <code>data/teams.json</code> pour ajuster.</p>
+  </section>
+  <div id="teams-list" class="grid appear"></div>
+</main>
+
+<nav class="bottom-nav">
+  <a id="bn-home" href="index.html">Home</a>
+  <a id="bn-teams" href="teams.html">Équipes</a>
+  <a id="bn-bracket" href="bracket.html">Bracket</a>
+</nav>
+
+<footer class="footer">© 2025 Rocket League Hub — démo statique.</footer>
+<script src="app.js"></script>
+<script>markActive('teams'); loadTeamsList();</script>
+</body>
+</html>
